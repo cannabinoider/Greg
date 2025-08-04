@@ -1,0 +1,397 @@
+[
+  {
+    "source": "Nvidia Corporation",
+    "target": "Jensen Huang",
+    "relation": "FOUNDER"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Chris Malachowsky",
+    "relation": "FOUNDER"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Curtis Priem",
+    "relation": "FOUNDER"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Nv1",
+    "relation": "PRODUCER"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Santa Clara, California",
+    "relation": "HEADQUARTERED_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gaming",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Professional Visualization",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Data Centers",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Automotive Technology",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gpus",
+    "relation": "MANUFACTURES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Ai",
+    "relation": "INVESTS_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Machine Learning",
+    "relation": "INVESTS_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Autonomous Vehicles",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Advanced Driver-Assistance Systems",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Geforce Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Quadro Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Tesla Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "A100 Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Nvidia Drive Solutions",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Gaming Segment",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Professional Visualization Segment",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Datacenter Segment",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia Corporation",
+    "target": "Automotive Segment",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Gaming Segment",
+    "target": "Geforce Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Professional Visualization Segment",
+    "target": "Quadro Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Datacenter Segment",
+    "target": "Tesla Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Datacenter Segment",
+    "target": "A100 Gpus",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Automotive Segment",
+    "target": "Nvidia Drive Solutions",
+    "relation": "SELLS"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Nvidia Drive",
+    "relation": "PRODUCES"
+  },
+  {
+    "source": "Nvidia Drive",
+    "target": "Automotive Segment",
+    "relation": "USED_IN"
+  },
+  {
+    "source": "Automotive Segment",
+    "target": "Autonomous Vehicle Technologies",
+    "relation": "USES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gpus",
+    "relation": "PRODUCES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Hardware Sales",
+    "relation": "HAS"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Software Licensing",
+    "relation": "HAS"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Ai Applications",
+    "relation": "PRODUCES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Cloud Services",
+    "relation": "OFFERS"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Datacenter",
+    "relation": "SUPPORTS"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Automotive Customers",
+    "relation": "SUPPORTS"
+  },
+  {
+    "source": "Geforce Gpus",
+    "target": "Gaming",
+    "relation": "TARGETS"
+  },
+  {
+    "source": "Geforce Gpus",
+    "target": "Consumer Market",
+    "relation": "TARGETS"
+  },
+  {
+    "source": "Quadro Gpus",
+    "target": "Professional Visualization",
+    "relation": "USEDIN"
+  },
+  {
+    "source": "Tesla And A100 Gpus",
+    "target": "Datacenter",
+    "relation": "OPTIMIZEDFOR"
+  },
+  {
+    "source": "Tesla And A100 Gpus",
+    "target": "Ai Applications",
+    "relation": "OPTIMIZEDFOR"
+  },
+  {
+    "source": "Nvidia Drive",
+    "target": "Automotive Ai",
+    "relation": "SOLUTIONFOR"
+  },
+  {
+    "source": "Nvidia Drive",
+    "target": "Autonomous Driving",
+    "relation": "SOLUTIONFOR"
+  },
+  {
+    "source": "Nvidia Ai Computing Hardware",
+    "target": "Blackwell Architecture",
+    "relation": "INCLUDES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gpus",
+    "relation": "SPECIALIZESIN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gpus",
+    "relation": "PRODUCES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Hpc Hardware",
+    "relation": "PRODUCES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Ai Technologies",
+    "relation": "DEVELOPS"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gaming",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Professional Visualization",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Datacenter",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Automotive Markets",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Tsmc",
+    "relation": "RELIES_ON"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Ampere",
+    "relation": "USES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Ada Lovelace",
+    "relation": "USES"
+  },
+  {
+    "source": "Ai Servers",
+    "target": "Energy-Efficient",
+    "relation": "HAS_ATTRIBUTE"
+  },
+  {
+    "source": "Ai Servers",
+    "target": "Reducing Operational Costs For Customers",
+    "relation": "HAS_ATTRIBUTE"
+  },
+  {
+    "source": "Ai Servers",
+    "target": "Nvidia",
+    "relation": "PRODUCED_BY"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Datacenter",
+    "relation": "OPERATES_IN"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Tsmc",
+    "relation": "PARTNER"
+  },
+  {
+    "source": "Ai Servers",
+    "target": "Heterogeneous Computing",
+    "relation": "USES"
+  },
+  {
+    "source": "Ai Servers",
+    "target": "Neuromorphic Computing",
+    "relation": "USES"
+  },
+  {
+    "source": "Quantum Computing",
+    "target": "Nvidia",
+    "relation": "IMPACT"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gaming Companies",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Gamers",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Cloud Computing Companies",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Coreweave",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Ai",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "High-Performance Computing",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Tesla",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Volkswagen",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Autonomous Vehicles",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Engineering",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Architecture",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Video Production",
+    "relation": "SUPPLIES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Graphics Processing Units",
+    "relation": "PRODUCES"
+  },
+  {
+    "source": "Nvidia",
+    "target": "Data Center Products",
+    "relation": "PRODUCES"
+  }
+]

@@ -1,0 +1,80 @@
+source,target,relation
+Nvidia Corporation,Jensen Huang,FOUNDER
+Nvidia Corporation,Chris Malachowsky,FOUNDER
+Nvidia Corporation,Curtis Priem,FOUNDER
+Nvidia Corporation,Nv1,PRODUCER
+Nvidia,"Santa Clara, California",HEADQUARTERED_IN
+Nvidia,Gaming,OPERATES_IN
+Nvidia,Professional Visualization,OPERATES_IN
+Nvidia,Data Centers,OPERATES_IN
+Nvidia,Automotive Technology,OPERATES_IN
+Nvidia,Gpus,MANUFACTURES
+Nvidia,Ai,INVESTS_IN
+Nvidia,Machine Learning,INVESTS_IN
+Nvidia,Autonomous Vehicles,SUPPLIES
+Nvidia,Advanced Driver-Assistance Systems,SUPPLIES
+Nvidia Corporation,Geforce Gpus,SELLS
+Nvidia Corporation,Quadro Gpus,SELLS
+Nvidia Corporation,Tesla Gpus,SELLS
+Nvidia Corporation,A100 Gpus,SELLS
+Nvidia Corporation,Nvidia Drive Solutions,SELLS
+Nvidia Corporation,Gaming Segment,OPERATES_IN
+Nvidia Corporation,Professional Visualization Segment,OPERATES_IN
+Nvidia Corporation,Datacenter Segment,OPERATES_IN
+Nvidia Corporation,Automotive Segment,OPERATES_IN
+Gaming Segment,Geforce Gpus,SELLS
+Professional Visualization Segment,Quadro Gpus,SELLS
+Datacenter Segment,Tesla Gpus,SELLS
+Datacenter Segment,A100 Gpus,SELLS
+Automotive Segment,Nvidia Drive Solutions,SELLS
+Nvidia,Nvidia Drive,PRODUCES
+Nvidia Drive,Automotive Segment,USED_IN
+Automotive Segment,Autonomous Vehicle Technologies,USES
+Nvidia,Gpus,PRODUCES
+Nvidia,Hardware Sales,HAS
+Nvidia,Software Licensing,HAS
+Nvidia,Ai Applications,PRODUCES
+Nvidia,Cloud Services,OFFERS
+Nvidia,Datacenter,SUPPORTS
+Nvidia,Automotive Customers,SUPPORTS
+Geforce Gpus,Gaming,TARGETS
+Geforce Gpus,Consumer Market,TARGETS
+Quadro Gpus,Professional Visualization,USEDIN
+Tesla And A100 Gpus,Datacenter,OPTIMIZEDFOR
+Tesla And A100 Gpus,Ai Applications,OPTIMIZEDFOR
+Nvidia Drive,Automotive Ai,SOLUTIONFOR
+Nvidia Drive,Autonomous Driving,SOLUTIONFOR
+Nvidia Ai Computing Hardware,Blackwell Architecture,INCLUDES
+Nvidia,Gpus,SPECIALIZESIN
+Nvidia,Gpus,PRODUCES
+Nvidia,Hpc Hardware,PRODUCES
+Nvidia,Ai Technologies,DEVELOPS
+Nvidia,Gaming,OPERATES_IN
+Nvidia,Professional Visualization,OPERATES_IN
+Nvidia,Datacenter,OPERATES_IN
+Nvidia,Automotive Markets,OPERATES_IN
+Nvidia,Tsmc,RELIES_ON
+Nvidia,Ampere,USES
+Nvidia,Ada Lovelace,USES
+Ai Servers,Energy-Efficient,HAS_ATTRIBUTE
+Ai Servers,Reducing Operational Costs For Customers,HAS_ATTRIBUTE
+Ai Servers,Nvidia,PRODUCED_BY
+Nvidia,Datacenter,OPERATES_IN
+Nvidia,Tsmc,PARTNER
+Ai Servers,Heterogeneous Computing,USES
+Ai Servers,Neuromorphic Computing,USES
+Quantum Computing,Nvidia,IMPACT
+Nvidia,Gaming Companies,SUPPLIES
+Nvidia,Gamers,SUPPLIES
+Nvidia,Cloud Computing Companies,SUPPLIES
+Nvidia,Coreweave,SUPPLIES
+Nvidia,Ai,SUPPLIES
+Nvidia,High-Performance Computing,SUPPLIES
+Nvidia,Tesla,SUPPLIES
+Nvidia,Volkswagen,SUPPLIES
+Nvidia,Autonomous Vehicles,SUPPLIES
+Nvidia,Engineering,SUPPLIES
+Nvidia,Architecture,SUPPLIES
+Nvidia,Video Production,SUPPLIES
+Nvidia,Graphics Processing Units,PRODUCES
+Nvidia,Data Center Products,PRODUCES

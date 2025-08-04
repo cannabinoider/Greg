@@ -1,0 +1,21 @@
+# PDF text extraction
+PyMuPDF==1.23.22
+
+# LangChain core + text splitting + experimental graph transformer
+langchain==0.1.20
+langchain-core==0.1.50
+langchain-experimental==0.0.57
+
+# Gemini LLM integration
+langchain-google-genai==0.0.11
+google-generativeai==0.3.2
+
+# Neo4j Python driver
+neo4j==5.20.0
+
+# Graph building + visualization
+networkx==3.3
+matplotlib==3.8.4
+
+# Data export
+pandas==2.2.2
